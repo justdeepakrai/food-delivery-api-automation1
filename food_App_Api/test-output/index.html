@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-API_Suite" class="navigator-link">
+              <span class="suite-name border-passed">API Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-API_Suite" class="navigator-link ">
+                    <span>C:\DeepakPractic\food_App_Api\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-API_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-API_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-API_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-API_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-API_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-API_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">23 methods,   23 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-API_Suite" class="hide-methods passed suite-API_Suite"> (hide)</a> <!-- hide-methods passed suite-API_Suite -->
+                      <a href="#" panel-name="suite-API_Suite" class="show-methods passed suite-API_Suite"> (show)</a> <!-- show-methods passed suite-API_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-API_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.DeliveryTest" class="method navigator-link" hash-for-method="cancelDeliveryTest">cancelDeliveryTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.OrdersTest" class="method navigator-link" hash-for-method="cancelOrderTest">cancelOrderTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.PaymentTest" class="method navigator-link" hash-for-method="cancelPaymentTest">cancelPaymentTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.DeliveryTest" class="method navigator-link" hash-for-method="createDeliveryRequestTest">createDeliveryRequestTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.OrdersTest" class="method navigator-link" hash-for-method="createOrderTest">createOrderTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.RestaurantTest" class="method navigator-link" hash-for-method="createRestaurantTest">createRestaurantTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.UserTest" class="method navigator-link" hash-for-method="createUserTest">createUserTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.RestaurantTest" class="method navigator-link" hash-for-method="deleteRestaurantTest">deleteRestaurantTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.UserTest" class="method navigator-link" hash-for-method="deleteUserTest">deleteUserTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.OrdersTest" class="method navigator-link" hash-for-method="getOrderByIdTest">getOrderByIdTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.PaymentTest" class="method navigator-link" hash-for-method="getPaymentStatusTest">getPaymentStatusTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.RestaurantTest" class="method navigator-link" hash-for-method="getRestaurantByIdTest">getRestaurantByIdTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.UserTest" class="method navigator-link" hash-for-method="getUserByIdTest">getUserByIdTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.PaymentTest" class="method navigator-link" hash-for-method="initiatePaymentTest">initiatePaymentTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.SearchTest" class="method navigator-link" hash-for-method="searchMenuByKeywordTest">searchMenuByKeywordTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.SearchTest" class="method navigator-link" hash-for-method="searchOrdersByKeywordTest">searchOrdersByKeywordTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.SearchTest" class="method navigator-link" hash-for-method="searchRestaurantByUsernameTest">searchRestaurantByUsernameTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.DeliveryTest" class="method navigator-link" hash-for-method="trackDeliveryTest">trackDeliveryTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.DeliveryTest" class="method navigator-link" hash-for-method="updateDeliveryStatusTest">updateDeliveryStatusTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.OrdersTest" class="method navigator-link" hash-for-method="updateOrderTest">updateOrderTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.RestaurantTest" class="method navigator-link" hash-for-method="updateRestaurantTest">updateRestaurantTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.UserTest" class="method navigator-link" hash-for-method="updateUserTest">updateUserTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="api.tests.PaymentTest" class="method navigator-link" hash-for-method="verifyPaymentTest">verifyPaymentTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-API_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-API_Suite" class="panel API_Suite">
+          <div class="suite-API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">api.tests.OrdersTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="cancelOrderTest">
+                  </a> <!-- cancelOrderTest -->
+                  <span class="method-name">cancelOrderTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="createOrderTest">
+                  </a> <!-- createOrderTest -->
+                  <span class="method-name">createOrderTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getOrderByIdTest">
+                  </a> <!-- getOrderByIdTest -->
+                  <span class="method-name">getOrderByIdTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="updateOrderTest">
+                  </a> <!-- updateOrderTest -->
+                  <span class="method-name">updateOrderTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Suite-class-passed -->
+          <div class="suite-API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">api.tests.DeliveryTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="cancelDeliveryTest">
+                  </a> <!-- cancelDeliveryTest -->
+                  <span class="method-name">cancelDeliveryTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="createDeliveryRequestTest">
+                  </a> <!-- createDeliveryRequestTest -->
+                  <span class="method-name">createDeliveryRequestTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="trackDeliveryTest">
+                  </a> <!-- trackDeliveryTest -->
+                  <span class="method-name">trackDeliveryTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="updateDeliveryStatusTest">
+                  </a> <!-- updateDeliveryStatusTest -->
+                  <span class="method-name">updateDeliveryStatusTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Suite-class-passed -->
+          <div class="suite-API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">api.tests.RestaurantTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="createRestaurantTest">
+                  </a> <!-- createRestaurantTest -->
+                  <span class="method-name">createRestaurantTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="deleteRestaurantTest">
+                  </a> <!-- deleteRestaurantTest -->
+                  <span class="method-name">deleteRestaurantTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getRestaurantByIdTest">
+                  </a> <!-- getRestaurantByIdTest -->
+                  <span class="method-name">getRestaurantByIdTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="updateRestaurantTest">
+                  </a> <!-- updateRestaurantTest -->
+                  <span class="method-name">updateRestaurantTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Suite-class-passed -->
+          <div class="suite-API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">api.tests.SearchTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="searchMenuByKeywordTest">
+                  </a> <!-- searchMenuByKeywordTest -->
+                  <span class="method-name">searchMenuByKeywordTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="searchOrdersByKeywordTest">
+                  </a> <!-- searchOrdersByKeywordTest -->
+                  <span class="method-name">searchOrdersByKeywordTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="searchRestaurantByUsernameTest">
+                  </a> <!-- searchRestaurantByUsernameTest -->
+                  <span class="method-name">searchRestaurantByUsernameTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Suite-class-passed -->
+          <div class="suite-API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">api.tests.UserTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="createUserTest">
+                  </a> <!-- createUserTest -->
+                  <span class="method-name">createUserTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="deleteUserTest">
+                  </a> <!-- deleteUserTest -->
+                  <span class="method-name">deleteUserTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getUserByIdTest">
+                  </a> <!-- getUserByIdTest -->
+                  <span class="method-name">getUserByIdTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="updateUserTest">
+                  </a> <!-- updateUserTest -->
+                  <span class="method-name">updateUserTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Suite-class-passed -->
+          <div class="suite-API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">api.tests.PaymentTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="cancelPaymentTest">
+                  </a> <!-- cancelPaymentTest -->
+                  <span class="method-name">cancelPaymentTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="getPaymentStatusTest">
+                  </a> <!-- getPaymentStatusTest -->
+                  <span class="method-name">getPaymentStatusTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="initiatePaymentTest">
+                  </a> <!-- initiatePaymentTest -->
+                  <span class="method-name">initiatePaymentTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyPaymentTest">
+                  </a> <!-- verifyPaymentTest -->
+                  <span class="method-name">verifyPaymentTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Suite-class-passed -->
+        </div> <!-- panel API_Suite -->
+        <div panel-name="test-xml-API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\DeepakPractic\food_App_Api\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;API Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;api.reports.ExtentTestListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Food Delivery API Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;api.tests.OrdersTest&quot;/&gt;
+      &lt;class name=&quot;api.tests.RestaurantTest&quot;/&gt;
+      &lt;class name=&quot;api.tests.UserTest&quot;/&gt;
+      &lt;class name=&quot;api.tests.PaymentTest&quot;/&gt;
+      &lt;class name=&quot;api.tests.DeliveryTest&quot;/&gt;
+      &lt;class name=&quot;api.tests.SearchTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Food Delivery API Tests --&gt;
+&lt;/suite&gt; &lt;!-- API Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for API Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Food Delivery API Tests (6 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for API Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for API Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_API_Suite');
+function tableData_API_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(23);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'cancelOrderTest')
+data.setCell(0, 2, 'api.tests.OrdersTest')
+data.setCell(0, 3, 5619);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'updateOrderTest')
+data.setCell(1, 2, 'api.tests.OrdersTest')
+data.setCell(1, 3, 1731);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'searchOrdersByKeywordTest')
+data.setCell(2, 2, 'api.tests.SearchTest')
+data.setCell(2, 3, 1461);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'searchRestaurantByUsernameTest')
+data.setCell(3, 2, 'api.tests.SearchTest')
+data.setCell(3, 3, 1226);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'updateRestaurantTest')
+data.setCell(4, 2, 'api.tests.RestaurantTest')
+data.setCell(4, 3, 1213);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'searchMenuByKeywordTest')
+data.setCell(5, 2, 'api.tests.SearchTest')
+data.setCell(5, 3, 1128);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'createRestaurantTest')
+data.setCell(6, 2, 'api.tests.RestaurantTest')
+data.setCell(6, 3, 549);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'createOrderTest')
+data.setCell(7, 2, 'api.tests.OrdersTest')
+data.setCell(7, 3, 519);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'updateUserTest')
+data.setCell(8, 2, 'api.tests.UserTest')
+data.setCell(8, 3, 485);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'initiatePaymentTest')
+data.setCell(9, 2, 'api.tests.PaymentTest')
+data.setCell(9, 3, 475);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'cancelDeliveryTest')
+data.setCell(10, 2, 'api.tests.DeliveryTest')
+data.setCell(10, 3, 467);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'updateDeliveryStatusTest')
+data.setCell(11, 2, 'api.tests.DeliveryTest')
+data.setCell(11, 3, 465);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'createUserTest')
+data.setCell(12, 2, 'api.tests.UserTest')
+data.setCell(12, 3, 460);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'verifyPaymentTest')
+data.setCell(13, 2, 'api.tests.PaymentTest')
+data.setCell(13, 3, 441);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'createDeliveryRequestTest')
+data.setCell(14, 2, 'api.tests.DeliveryTest')
+data.setCell(14, 3, 428);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'cancelPaymentTest')
+data.setCell(15, 2, 'api.tests.PaymentTest')
+data.setCell(15, 3, 419);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'deleteRestaurantTest')
+data.setCell(16, 2, 'api.tests.RestaurantTest')
+data.setCell(16, 3, 416);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'deleteUserTest')
+data.setCell(17, 2, 'api.tests.UserTest')
+data.setCell(17, 3, 408);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'getOrderByIdTest')
+data.setCell(18, 2, 'api.tests.OrdersTest')
+data.setCell(18, 3, 173);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'getRestaurantByIdTest')
+data.setCell(19, 2, 'api.tests.RestaurantTest')
+data.setCell(19, 3, 124);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'trackDeliveryTest')
+data.setCell(20, 2, 'api.tests.DeliveryTest')
+data.setCell(20, 3, 115);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'getUserByIdTest')
+data.setCell(21, 2, 'api.tests.UserTest')
+data.setCell(21, 3, 109);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'getPaymentStatusTest')
+data.setCell(22, 2, 'api.tests.PaymentTest')
+data.setCell(22, 3, 109);
+window.suiteTableData['API_Suite']= { tableData: data, tableDiv: 'times-div-API_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 18 seconds</span>
+              <div id="times-div-API_Suite">
+              </div> <!-- times-div-API_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for API Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">api.tests.OrdersTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">cancelOrderTest</span>
+                <span class="method-start">1455 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">createOrderTest</span>
+                <span class="method-start">7093 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">getOrderByIdTest</span>
+                <span class="method-start">7628 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">updateOrderTest</span>
+                <span class="method-start">7808 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">api.tests.RestaurantTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">9560 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">createRestaurantTest</span>
+                <span class="method-start">9563 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">deleteRestaurantTest</span>
+                <span class="method-start">10121 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">getRestaurantByIdTest</span>
+                <span class="method-start">10543 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">updateRestaurantTest</span>
+                <span class="method-start">10677 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">api.tests.UserTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">11895 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">createUserTest</span>
+                <span class="method-start">11903 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">deleteUserTest</span>
+                <span class="method-start">12370 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">getUserByIdTest</span>
+                <span class="method-start">12787 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">updateUserTest</span>
+                <span class="method-start">12902 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">api.tests.PaymentTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">13391 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">cancelPaymentTest</span>
+                <span class="method-start">13395 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">getPaymentStatusTest</span>
+                <span class="method-start">13821 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">initiatePaymentTest</span>
+                <span class="method-start">13936 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyPaymentTest</span>
+                <span class="method-start">14419 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">api.tests.DeliveryTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">14868 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">cancelDeliveryTest</span>
+                <span class="method-start">14870 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">createDeliveryRequestTest</span>
+                <span class="method-start">15341 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">trackDeliveryTest</span>
+                <span class="method-start">15773 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">updateDeliveryStatusTest</span>
+                <span class="method-start">15892 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">api.tests.SearchTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setup</span>
+                <span class="method-start">16361 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">searchMenuByKeywordTest</span>
+                <span class="method-start">16363 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">searchOrdersByKeywordTest</span>
+                <span class="method-start">17494 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">searchRestaurantByUsernameTest</span>
+                <span class="method-start">18959 ms</span>
+              </div> <!-- test-method -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

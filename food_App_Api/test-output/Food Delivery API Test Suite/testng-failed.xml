@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Food Delivery API Test Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Food Delivery API Tests(failed)">
+    <classes>
+      <class name="com.foodapp.tests.PaymentTest">
+        <methods>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="cleanup"/>
+          <include name="initiatePaymentTest"/>
+          <include name="startTest"/>
+          <include name="verifyPaymentTest"/>
+          <include name="checkPaymentStatusTest"/>
+        </methods>
+      </class> <!-- com.foodapp.tests.PaymentTest -->
+      <class name="com.foodapp.tests.RestaurantTest">
+        <methods>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="cleanup"/>
+          <include name="addMenuItemTest"/>
+          <include name="startTest"/>
+          <include name="createRestaurantTest"/>
+        </methods>
+      </class> <!-- com.foodapp.tests.RestaurantTest -->
+      <class name="com.foodapp.tests.SearchTest">
+        <methods>
+          <include name="setup"/>
+          <include name="searchMenuTest"/>
+          <include name="tearDown"/>
+          <include name="cleanup"/>
+          <include name="searchRestaurantsTest"/>
+          <include name="startTest"/>
+        </methods>
+      </class> <!-- com.foodapp.tests.SearchTest -->
+      <class name="com.foodapp.tests.DeliveryTest">
+        <methods>
+          <include name="trackDeliveryTest"/>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="cleanup"/>
+          <include name="startTest"/>
+        </methods>
+      </class> <!-- com.foodapp.tests.DeliveryTest -->
+      <class name="com.foodapp.tests.UserTest">
+        <methods>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="userRegistrationTest"/>
+          <include name="cleanup"/>
+          <include name="userLoginTest"/>
+          <include name="startTest"/>
+        </methods>
+      </class> <!-- com.foodapp.tests.UserTest -->
+      <class name="com.foodapp.tests.OrderTest">
+        <methods>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="cleanup"/>
+          <include name="updateOrderTest"/>
+          <include name="createOrderTest"/>
+          <include name="startTest"/>
+        </methods>
+      </class> <!-- com.foodapp.tests.OrderTest -->
+    </classes>
+  </test> <!-- Food Delivery API Tests(failed) -->
+</suite> <!-- Failed suite [Food Delivery API Test Suite] -->

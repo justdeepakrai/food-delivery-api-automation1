@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="23" passed="23" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-17T00:48:55 IST" name="API Suite" finished-at="2025-09-17T00:49:15 IST" duration-ms="20303">
+    <groups>
+    </groups>
+    <test started-at="2025-09-17T00:48:55 IST" name="Food Delivery API Tests" finished-at="2025-09-17T00:49:15 IST" duration-ms="20303">
+      <class name="api.tests.DeliveryTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:api.tests.DeliveryTest@76b07f29]" started-at="2025-09-17T00:49:10 IST" name="setup" finished-at="2025-09-17T00:49:10 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="cancelDeliveryTest()[pri:0, instance:api.tests.DeliveryTest@76b07f29]" started-at="2025-09-17T00:49:10 IST" name="cancelDeliveryTest" finished-at="2025-09-17T00:49:10 IST" duration-ms="467" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cancelDeliveryTest -->
+        <test-method signature="createDeliveryRequestTest()[pri:0, instance:api.tests.DeliveryTest@76b07f29]" started-at="2025-09-17T00:49:10 IST" name="createDeliveryRequestTest" finished-at="2025-09-17T00:49:10 IST" duration-ms="428" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createDeliveryRequestTest -->
+        <test-method signature="trackDeliveryTest()[pri:0, instance:api.tests.DeliveryTest@76b07f29]" started-at="2025-09-17T00:49:10 IST" name="trackDeliveryTest" finished-at="2025-09-17T00:49:11 IST" duration-ms="115" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- trackDeliveryTest -->
+        <test-method signature="updateDeliveryStatusTest()[pri:0, instance:api.tests.DeliveryTest@76b07f29]" started-at="2025-09-17T00:49:11 IST" name="updateDeliveryStatusTest" finished-at="2025-09-17T00:49:11 IST" duration-ms="465" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateDeliveryStatusTest -->
+      </class> <!-- api.tests.DeliveryTest -->
+      <class name="api.tests.OrdersTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:api.tests.OrdersTest@2c78324b]" started-at="2025-09-17T00:48:55 IST" name="setup" finished-at="2025-09-17T00:48:56 IST" duration-ms="1414" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="cancelOrderTest()[pri:0, instance:api.tests.OrdersTest@2c78324b]" started-at="2025-09-17T00:48:56 IST" name="cancelOrderTest" finished-at="2025-09-17T00:49:02 IST" duration-ms="5619" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cancelOrderTest -->
+        <test-method signature="createOrderTest()[pri:0, instance:api.tests.OrdersTest@2c78324b]" started-at="2025-09-17T00:49:02 IST" name="createOrderTest" finished-at="2025-09-17T00:49:02 IST" duration-ms="519" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createOrderTest -->
+        <test-method signature="getOrderByIdTest()[pri:0, instance:api.tests.OrdersTest@2c78324b]" started-at="2025-09-17T00:49:02 IST" name="getOrderByIdTest" finished-at="2025-09-17T00:49:02 IST" duration-ms="173" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getOrderByIdTest -->
+        <test-method signature="updateOrderTest()[pri:0, instance:api.tests.OrdersTest@2c78324b]" started-at="2025-09-17T00:49:02 IST" name="updateOrderTest" finished-at="2025-09-17T00:49:04 IST" duration-ms="1731" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateOrderTest -->
+      </class> <!-- api.tests.OrdersTest -->
+      <class name="api.tests.UserTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:api.tests.UserTest@4149c063]" started-at="2025-09-17T00:49:07 IST" name="setup" finished-at="2025-09-17T00:49:07 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="createUserTest()[pri:0, instance:api.tests.UserTest@4149c063]" started-at="2025-09-17T00:49:07 IST" name="createUserTest" finished-at="2025-09-17T00:49:07 IST" duration-ms="460" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUserTest -->
+        <test-method signature="deleteUserTest()[pri:0, instance:api.tests.UserTest@4149c063]" started-at="2025-09-17T00:49:07 IST" name="deleteUserTest" finished-at="2025-09-17T00:49:07 IST" duration-ms="408" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteUserTest -->
+        <test-method signature="getUserByIdTest()[pri:0, instance:api.tests.UserTest@4149c063]" started-at="2025-09-17T00:49:07 IST" name="getUserByIdTest" finished-at="2025-09-17T00:49:08 IST" duration-ms="109" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getUserByIdTest -->
+        <test-method signature="updateUserTest()[pri:0, instance:api.tests.UserTest@4149c063]" started-at="2025-09-17T00:49:08 IST" name="updateUserTest" finished-at="2025-09-17T00:49:08 IST" duration-ms="485" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateUserTest -->
+      </class> <!-- api.tests.UserTest -->
+      <class name="api.tests.PaymentTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:api.tests.PaymentTest@9cb8225]" started-at="2025-09-17T00:49:08 IST" name="setup" finished-at="2025-09-17T00:49:08 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="cancelPaymentTest()[pri:0, instance:api.tests.PaymentTest@9cb8225]" started-at="2025-09-17T00:49:08 IST" name="cancelPaymentTest" finished-at="2025-09-17T00:49:08 IST" duration-ms="419" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cancelPaymentTest -->
+        <test-method signature="getPaymentStatusTest()[pri:0, instance:api.tests.PaymentTest@9cb8225]" started-at="2025-09-17T00:49:08 IST" name="getPaymentStatusTest" finished-at="2025-09-17T00:49:09 IST" duration-ms="109" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getPaymentStatusTest -->
+        <test-method signature="initiatePaymentTest()[pri:0, instance:api.tests.PaymentTest@9cb8225]" started-at="2025-09-17T00:49:09 IST" name="initiatePaymentTest" finished-at="2025-09-17T00:49:09 IST" duration-ms="475" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initiatePaymentTest -->
+        <test-method signature="verifyPaymentTest()[pri:0, instance:api.tests.PaymentTest@9cb8225]" started-at="2025-09-17T00:49:09 IST" name="verifyPaymentTest" finished-at="2025-09-17T00:49:10 IST" duration-ms="441" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPaymentTest -->
+      </class> <!-- api.tests.PaymentTest -->
+      <class name="api.tests.RestaurantTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:api.tests.RestaurantTest@5852c06f]" started-at="2025-09-17T00:49:04 IST" name="setup" finished-at="2025-09-17T00:49:04 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="createRestaurantTest()[pri:0, instance:api.tests.RestaurantTest@5852c06f]" started-at="2025-09-17T00:49:04 IST" name="createRestaurantTest" finished-at="2025-09-17T00:49:05 IST" duration-ms="549" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createRestaurantTest -->
+        <test-method signature="deleteRestaurantTest()[pri:0, instance:api.tests.RestaurantTest@5852c06f]" started-at="2025-09-17T00:49:05 IST" name="deleteRestaurantTest" finished-at="2025-09-17T00:49:05 IST" duration-ms="416" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteRestaurantTest -->
+        <test-method signature="getRestaurantByIdTest()[pri:0, instance:api.tests.RestaurantTest@5852c06f]" started-at="2025-09-17T00:49:05 IST" name="getRestaurantByIdTest" finished-at="2025-09-17T00:49:05 IST" duration-ms="124" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getRestaurantByIdTest -->
+        <test-method signature="updateRestaurantTest()[pri:0, instance:api.tests.RestaurantTest@5852c06f]" started-at="2025-09-17T00:49:05 IST" name="updateRestaurantTest" finished-at="2025-09-17T00:49:07 IST" duration-ms="1213" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateRestaurantTest -->
+      </class> <!-- api.tests.RestaurantTest -->
+      <class name="api.tests.SearchTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:api.tests.SearchTest@38af9828]" started-at="2025-09-17T00:49:11 IST" name="setup" finished-at="2025-09-17T00:49:11 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="searchMenuByKeywordTest()[pri:0, instance:api.tests.SearchTest@38af9828]" started-at="2025-09-17T00:49:11 IST" name="searchMenuByKeywordTest" finished-at="2025-09-17T00:49:12 IST" duration-ms="1128" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchMenuByKeywordTest -->
+        <test-method signature="searchOrdersByKeywordTest()[pri:0, instance:api.tests.SearchTest@38af9828]" started-at="2025-09-17T00:49:12 IST" name="searchOrdersByKeywordTest" finished-at="2025-09-17T00:49:14 IST" duration-ms="1461" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchOrdersByKeywordTest -->
+        <test-method signature="searchRestaurantByUsernameTest()[pri:0, instance:api.tests.SearchTest@38af9828]" started-at="2025-09-17T00:49:14 IST" name="searchRestaurantByUsernameTest" finished-at="2025-09-17T00:49:15 IST" duration-ms="1226" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchRestaurantByUsernameTest -->
+      </class> <!-- api.tests.SearchTest -->
+    </test> <!-- Food Delivery API Tests -->
+  </suite> <!-- API Suite -->
+</testng-results>
